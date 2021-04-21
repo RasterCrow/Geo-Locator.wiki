@@ -18,7 +18,7 @@ You can also restrict that API Key to be used only on the Maps API and only on t
 
 After creating the key you simply need to paste it when you create a lobby. GeoLocator will start using that key when loading Maps.
 
-I know this may scare you, but rest assured that by using a private key of yours, unless you play 20/h a days it would be difficult to reach the data cap.
+I know this may scare you, but rest assured that by using a private key of yours, unless you play 20 hours a day it would be difficult to reach the data cap.
 Plus you can always check your usage and billing from the Google Cloud console and also remove that API Key completely.
 
 GeoLocator will only store that API Key while you play, to share it with other people joining that lobby and will use it only during that session.
