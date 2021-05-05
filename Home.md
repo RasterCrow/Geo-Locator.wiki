@@ -1,12 +1,14 @@
 # Geo Locator Guide
 Small guide to help you setup GeoLocator
 ## Use the hosted version.
+**UPDATE:  Appearantly Google sometimes lets an application use the Maps API without a Key, for a limited amount of calls. I, therefore, decided to remove the API Key as a required parameter and let users play until Google blocks the free usage...**
+
 This is the simplest way to play the game.
 On the [webpage](https://geolocator.rastercrow.me/) of GeoLocator you can play the game without worrying to setup Firebase.
 
 The only thing you need is a Google API Key. This key is needed to load Google Maps and Google Street View.
 Google offers up to 200$ of free key usage ( which is a lot of game time for a group of 3-6 players ), after that it costs for each API call.
-Unfortunately I can't offer a personal key cause it would reach the usage cap pretty fast, but you can safely create one for yourself and use it for you and you friends only.
+Unfortunately, I can't offer a personal key cause it would reach the usage cap pretty fast, but you can safely create one for yourself and use it for you and your friends only.
 The key looks something like this : 
 ```
 AIzaSyA3uf4UjepZAFsT3Gt7pDDOhvVdDq_LR2s
@@ -37,6 +39,6 @@ REACT_APP_APP_ID= "YOUR-DATA"
 REACT_APP_MEASUREMENT_ID= "YOUR-DATA"
 ```
 You should also implement better security rules for for accessing real time database and quotas for the api key.
-You can then deploy it somewhere ( I use Firebase Hosting ) and limit it to the your friends, so other people don't have access to it.
+You can then deploy it somewhere ( I use Firebase Hosting ) and limit it to your friends, so other people don't have access to it.
 
 ***to do***
