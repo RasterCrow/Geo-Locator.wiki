@@ -1,7 +1,6 @@
 # Geo Locator Guide
 Small guide to help you setup GeoLocator
 ## Use the hosted version.
-**UPDATE:  Appearantly Google sometimes lets an application use the Maps API without a Key, for a limited amount of calls. I, therefore, decided to remove the API Key as a required parameter and let users play until Google blocks the free usage...**
 
 This is the simplest way to play the game.
 On the [webpage](https://geolocator.rastercrow.me/) of GeoLocator you can play the game without worrying to setup Firebase.
