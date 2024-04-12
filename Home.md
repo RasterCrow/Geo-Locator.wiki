@@ -1,6 +1,6 @@
-***UPDATE : The free API key used on the website was being abused, so I decided to remove it. You now need to create your own API key to play.***
-
 # Geo Locator Guide
+### ***The free API key used on the website was being abused, so I decided to remove it. You now need to create your own API key to play.***
+
 Small guide to help you setup GeoLocator
 ## Use the hosted version.
 
